@@ -48,6 +48,10 @@ I'm a proactive person, self-driven and guided by personal values of Integrity, 
 <img alt="MySQL" src="https://img.shields.io/badge/mysql-00618a?logo=mysql&logoColor=white&style=for-the-badge" />
 </p>
 
+**Data Analysis**
+
+<p>Power BI <br>Azure Databricks</p>
+
 **Version Control**
 
 <img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /> 
@@ -84,11 +88,10 @@ I'm a proactive person, self-driven and guided by personal values of Integrity, 
 <img alt="GitPod" src="https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white" /> 
 </p>
 
-- 🔭 I’m currently working on familiarising myself with automated testing...
-- 🌱 I’m currently learning Unittest...
+- 🔭 I’m currently working on building experience using Azure Databricks...
+- 🌱 I’m always looking for opportunities to learn...
 - 👯 I’m looking to collaborate on software development projects...
-- 🤔 I’m looking for help with finding my first software development job
-- 💬 Ask me about loom bands, I've spent my summer being roped into creating loom band jewellery!             
+- 💬 Ask me about loom bands, I've spent last summer being roped into creating loom band jewellery!             
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: I love the sea. Swimming in it, walking by it, listening to it - unfortunately I live in the midlands!
 
