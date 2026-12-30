@@ -6,9 +6,9 @@ Full Stack Software Developer
 
 ### Hi there 👋
 
-I am a recent graduate of Code Institute's Diploma in Full Stack Software Development (E-commerce).
+I am a graduate of Code Institute's Diploma in Full Stack Software Development (E-commerce).
 
-I have a background in administration and bring well developed creative problem solving, communication and collaboration skills, along with career and life experience being logical, responsive, persistent, resourceful and ambitious.  
+I have a background in administration and financial services, and I bring well developed creative problem solving, communication and collaboration skills, along with career and life experience being logical, responsive, persistent, resourceful and ambitious.  
 
 I'm a proactive person, self-driven and guided by personal values of Integrity, Respect and Transparency.
 
